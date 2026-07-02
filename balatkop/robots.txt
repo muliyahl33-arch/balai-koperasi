@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://balatkop.depok.go.id/sitemap.xml
